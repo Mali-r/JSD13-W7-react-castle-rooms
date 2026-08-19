@@ -1,8 +1,8 @@
+import { useState } from "react";
 import { MessageContext } from "./MessageContext";
 
 export const MessageProvider = ({ children }) => {
-  const [message, setMessage] = useState("");
-  
+   
   const [question, setQuestion] = useState("");
   const [answer, setAnswer] = useState("");
 
